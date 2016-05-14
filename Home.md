@@ -1,5 +1,3 @@
-Welcome to the root_numpy wiki!
-
 ## Open Tasks for root_numpy 5.0.0
 
 * Support TClonesArrays (i.e. MadGraph output)
